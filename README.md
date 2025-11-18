@@ -35,7 +35,7 @@ PASS: txze yqrs ncmj gtqr
 API KEY GROQ: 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
 
 
-▶️ 5. Ejecutar la aplicación
+# Ejecutar la aplicación
 python app.py
 
 #! Solución si Tesseract falla con el idioma Español
